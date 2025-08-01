@@ -1,70 +1,77 @@
-<div align="center">
-  <img
-    src="https://media.tenor.com/nPxAn9NBqfIAAAAC/beavis-computer.gif"
-    width="200"
-  />
-  <h1 align="center">Greetings 👋, I'm Bryan Lazo</h1>
-</div>
-<p align="left">
-Full-Stack Developer with over three years of experience specializing in Angular, ReactJS, and Java, with additional expertise in using Astro for building landing pages. My skills focus on creating dynamic, responsive, and user-friendly web applications using these modern technologies. 🌐💻 With a solid foundation in web development, I focus on crafting exceptional digital experiences. I am dedicated to continuous learning and bringing innovative solutions to complex problems.
+<h1 align="center">Hi 👋, I'm Bryan Lazo</h1>
+<h3 align="center">Full-Stack Developer | +3 years of experience building scalable web apps and software solutions</h3>
+
+<p align="center">
+🌎 From El Salvador, working with companies across Latin America and the U.S.<br>
+🛠 Specialized in React, Angular, Java, .NET, and scalable backend services.<br>
+📍 Currently based in Dallas, TX • Available to connect.
 </p>
 
 ---
-<div>
-  <h2 align="center">Frontend Development Expertise</h2>
-  <ul align="left">
-    <li>✔️ Expert in Angular, ReactJS, Astro, HTML5, CSS3, and JavaScript</li>
-    <li>✔️ Building responsive and mobile-first web designs 📱</li>
-    <li>✔️ Creating reusable UI components with Angular and React ♻️</li>
-    <li>✔️ Building fast and optimized landing pages with Astro 🚀</li>
-    <li>✔️ Ensuring web accessibility and adherence to web standards ♿</li>
-    <li>✔️ Utilizing CSS pre-processors like SASS/SCSS for better styling 🎨</li>
-    <li>✔️ Implementing state management with NgRx for Angular and Redux Toolkit for React 🗂️</li>
-    <li>✔️ Using version control systems like Git for collaborative development 👥</li>
-    <li>✔️ Optimizing frontend performance for faster load times ⚡</li>
-    <li>✔️ Troubleshooting and resolving cross-browser compatibility issues 🌐</li>
-    <li>✔️ Writing unit and integration tests for front-end components to ensure code quality and reliability 🧪</li>
-  </ul>
-</div>
+
+## 🧑‍💻 About Me
+
+Full-stack developer who began coding in high school and earned an Associate Degree in Systems Engineering. I've worked in diverse environments—from startups to enterprise-level teams—and contributed to impactful projects across multiple domains including CRM systems, enterprise software, and AI diagnostics.
+
+I love solving real-world problems through clean, scalable code and enjoy mentoring junior developers to grow alongside me.
 
 ---
 
-<div>
-  <h2 align="center">Backend Development Expertise</h2>
-  <ul align="left">
-    <li>✔️ Proficient in Java, Spring Framework, and Hibernate ☕</li>
-    <li>✔️ Designing and implementing RESTful APIs 🌉</li>
-    <li>✔️ Managing databases with SQL and NoSQL solutions 🗄️</li>
-    <li>✔️ Implementing security best practices for backend services 🔒</li>
-    <li>✔️ Writing unit and integration tests for robust code 🧩</li>
-    <li>✔️ Experience with microservices architecture 🏗️</li>
-    <li>✔️ Automating tasks and processes for efficient development ⚙️</li>
-    <li>✔️ Integrating third-party services and APIs 🔗</li>
-  </ul>
-</div>
+## 🚀 Featured Projects
+
+### [GeoClient](https://meet-geoclient.pages.dev/)  
+**Hybrid CRM for itinerant sales teams**  
+A full-stack tool combining client geolocation, Trello-style scheduling, and automated route creation.  
+Built with **React**, **ShadCN**, **Leaflet**, and **Supabase**.  
+
+### Billify  
+**Customer & Invoice Management Platform**  
+Full-featured app with role-based access, 2FA, PDF/Excel exports, and business insights.  
+Stack: **Java**, **Spring Boot**, **Angular**, **MySQL**
 
 ---
 
-<div align="center">
-  <h2 align="center">About Me</h2>
-  <p align="left">
-    Outside of coding, I value personal growth, fitness, and time with family and friends. I believe in continuous learning and strive to stay on the cutting edge of web development. Thank you for visiting my profile! If you'd like to collaborate or discuss a project, feel free to reach out. 🚀
-  </p>
-</div>
+## 🛠 Skills & Tools
+
+### Languages & Frameworks
+`Java` `C#` `JavaScript` `TypeScript` `Python`  
+`React` `Angular` `Spring Boot` `ASP.NET Core` `Node.js`
+
+### Databases & DevOps
+`PostgreSQL` `MySQL` `SQLite` `Supabase`  
+`Docker` `AWS` `ETL` `UC4`
+
+### Frontend & UI
+`Astro` `Tailwind CSS` `ShadCN` `Leaflet.js`  
+`Next.js` `Razor Pages` `Responsive Design`
+
+### Development Practices
+`Clean Architecture` `Agile` `Testing & Debugging`  
+`CI/CD` `Version Control with GitHub` `MVC`
+
+### Soft Skills
+`Mentorship` `Teamwork` `Communication`  
+`Time Management` `Continuous Learning` `Problem Solving`
 
 ---
 
-<div>
-  <h3 align="center">Connect with me:</h3>
-  <p align="center">
-    <a href="https://linkedin.com/in/bryanlazodev" target="_blank" rel="noreferrer">
-      <img align="center" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="LinkedIn" height="30" width="40" />
-    </a>
-    <a href="https://www.youtube.com/@laztechdev" target="_blank" rel="noreferrer">
-      <img align="center" src="https://www.vectorlogo.zone/logos/youtube/youtube-icon.svg" alt="YouTube" height="30" width="40" />
-    </a>
-    <a href="https://blazo-dev.vercel.app/" target="_blank" rel="noreferrer">
-      <img align="center" src="https://www.svgrepo.com/show/267862/portfolio.svg" alt="Portfolio" height="30" width="40" />
-    </a>
-  </p>
-</div>
+## 🎓 Education
+
+**Associate Degree in Systems Engineering**  
+Graduated with a focus on software development, database design, and system architecture.
+
+---
+
+## 📫 Let's Connect
+
+- **Email:** blazo.dev@gmail.com  
+- **Portfolio:** [blazo-dev.vercel.app](https://blazo-dev.vercel.app)  
+- **LinkedIn:** [linkedin.com/in/bryanlazodev](https://linkedin.com/in/bryanlazodev)  
+- **YouTube:** [LaztHQ](https://www.youtube.com/c/lazthq)  
+- **GitHub:** [@blazo-dev](https://github.com/blazo-dev)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=blazo-dev&show_icons=true&locale=en&layout=compact" alt="blazo-dev" />
+</p>
