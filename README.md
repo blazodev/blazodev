@@ -17,20 +17,6 @@ I love solving real-world problems through clean, scalable code and enjoy mentor
 
 ---
 
-## 🚀 Featured Projects
-
-### [GeoClient](https://meet-geoclient.pages.dev/)  
-**Hybrid CRM for itinerant sales teams**  
-A full-stack tool combining client geolocation, Trello-style scheduling, and automated route creation.  
-Built with **React**, **ShadCN**, **Leaflet**, and **Supabase**.  
-
-### Billify  
-**Customer & Invoice Management Platform**  
-Full-featured app with role-based access, 2FA, PDF/Excel exports, and business insights.  
-Stack: **Java**, **Spring Boot**, **Angular**, **MySQL**
-
----
-
 ## 🛠 Skills & Tools
 
 ### Languages & Frameworks
@@ -52,13 +38,6 @@ Stack: **Java**, **Spring Boot**, **Angular**, **MySQL**
 ### Soft Skills
 `Mentorship` `Teamwork` `Communication`  
 `Time Management` `Continuous Learning` `Problem Solving`
-
----
-
-## 🎓 Education
-
-**Associate Degree in Systems Engineering**  
-Graduated with a focus on software development, database design, and system architecture.
 
 ---
 
