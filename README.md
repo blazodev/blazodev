@@ -1,56 +1,50 @@
-<h1 align="center">Hi 👋, I'm Bryan Lazo</h1>
-<h3 align="center">Full-Stack Developer | +3 years of experience building scalable web apps and software solutions</h3>
+<h1 align="center">Hey, I'm Bryan Lazo 👋</h1>
+<h3 align="center">Generative AI Engineer · RAG Systems & Agentic Architectures · AWS</h3>
 
 <p align="center">
-🌎 From El Salvador, working with companies across Latin America and the U.S.<br>
-🛠 Specialized in React, Angular, Java, .NET, and scalable backend services.<br>
-📍 Currently based in Dallas, TX • Available to connect.
+  🤖 Building production-grade AI systems — RAG pipelines, MCP integrations, and agentic architectures on AWS<br>
+  ☁️ Specialized in Amazon Bedrock · AgentCore · Strands Agents · FastMCP · Lambda · CDK<br>
+  📍 Dallas–Fort Worth, TX · Open to connecting
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-Full-stack developer who began coding in high school and earned an Associate Degree in Systems Engineering. I've worked in diverse environments—from startups to enterprise-level teams—and contributed to impactful projects across multiple domains including CRM systems, enterprise software, and AI diagnostics.
+Generative AI Engineer with 3+ years of experience shipping production AI infrastructure. I design and deploy end-to-end RAG pipelines, agentic systems, and MCP servers on AWS — currently at AAA Auto Club Enterprises, where I build the backend AI systems powering real-time chatbot experiences for call center agents.
 
-I love solving real-world problems through clean, scalable code and enjoy mentoring junior developers to grow alongside me.
+Before AI engineering, I built scalable backend services for enterprise clients across Central America and formally trained 8 junior developers at Grupo Consiti — 6 were subsequently hired full-time.
+
+I started coding in high school, hold an A.S. in Systems Engineering, and am AWS Certified Cloud Practitioner.
 
 ---
 
 ## 🛠 Skills & Tools
 
+### AI & Cloud
+`Amazon Bedrock` `Bedrock Knowledge Bases` `AgentCore Runtime & Gateway`  
+`Strands Agents` `FastMCP` `MCP Protocol` `RAG Pipelines`  
+`Prompt Engineering` `Chunk-level Metadata` `Amazon Cognito`  
+`AWS Lambda` `DynamoDB` `S3` `CloudWatch` `AWS CDK` `Docker` `GitHub Actions`
+
 ### Languages & Frameworks
-`Java` `C#` `JavaScript` `TypeScript` `Python`  
-`React` `Angular` `Spring Boot` `ASP.NET Core` `Node.js`
+`Python` `JavaScript` `TypeScript` `Java`  
+`React` `Spring Boot` `NestJS` `Node.js` `C#` `ASP.NET` `Angular`
 
-### Databases & DevOps
-`PostgreSQL` `MySQL` `SQLite` `Supabase`  
-`Docker` `AWS` `ETL` `UC4`
-
-### Frontend & UI
-`Astro` `Tailwind CSS` `ShadCN` `Leaflet.js`  
-`Next.js` `Razor Pages` `Responsive Design`
-
-### Development Practices
-`Clean Architecture` `Agile` `Testing & Debugging`  
-`CI/CD` `Version Control with GitHub` `MVC`
-
-### Soft Skills
-`Mentorship` `Teamwork` `Communication`  
-`Time Management` `Continuous Learning` `Problem Solving`
+### Tools & Practices
+`Git` `Postman` `CI/CD` `Infrastructure as Code (IaC)`  
+`REST APIs` `ETL Pipelines` `Agile/Scrum`
 
 ---
 
 ## 📫 Let's Connect
 
-- **Email:** blazo.dev@gmail.com  
-- **Portfolio:** [blazo-dev.vercel.app](https://blazo-dev.vercel.app)  
-- **LinkedIn:** [linkedin.com/in/bryanlazodev](https://linkedin.com/in/bryanlazodev)  
-- **YouTube:** [LaztHQ](https://www.youtube.com/c/lazthq)  
+- **Email:** blazo.dev@gmail.com
+- **Portfolio:** [blazo-dev.vercel.app](https://blazo-dev.vercel.app)
+- **LinkedIn:** [linkedin.com/in/bryanlazodev](https://linkedin.com/in/bryanlazodev)
+- **YouTube:** [LaztHQ](https://www.youtube.com/c/lazthq)
 - **GitHub:** [@blazo-dev](https://github.com/blazo-dev)
 
----
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=blazo-dev&show_icons=true&locale=en&layout=compact" alt="blazo-dev" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=blazo-dev&show_icons=true&locale=en&layout=compact&theme=dark" alt="blazo-dev" />
 </p>
