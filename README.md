@@ -40,11 +40,6 @@ I started coding in high school, hold an A.S. in Systems Engineering, and am AWS
 ## 📫 Let's Connect
 
 - **Email:** blazo.dev@gmail.com
-- **Portfolio:** [blazo-dev.vercel.app](https://blazo-dev.vercel.app)
 - **LinkedIn:** [linkedin.com/in/bryanlazodev](https://linkedin.com/in/bryanlazodev)
 - **YouTube:** [LaztHQ](https://www.youtube.com/c/lazthq)
 - **GitHub:** [@blazo-dev](https://github.com/blazo-dev)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=blazo-dev&show_icons=true&locale=en&layout=compact&theme=dark" alt="blazo-dev" />
-</p>
