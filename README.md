@@ -41,5 +41,5 @@ I started coding in high school, hold an A.S. in Systems Engineering, and am AWS
 
 - **Email:** blazo.dev@gmail.com
 - **LinkedIn:** [linkedin.com/in/bryanlazodev](https://linkedin.com/in/bryanlazodev)
-- **YouTube:** [blazo](https://www.youtube.com/c/blazodev)
+- **YouTube:** [blazo](https://www.youtube.com/@blazodev)
 - **GitHub:** [@blazo-dev](https://github.com/blazo-dev)
