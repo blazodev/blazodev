@@ -1,8 +1,5 @@
-<h1 align="center">Bryan Lazo</h1>
-
 <p align="center">
-Salesforce AI Engineer · Agentforce · AWS<br>
-Dallas-Fort Worth, TX
+  <img alt="Bryan Lazo, Salesforce AI Engineer, Agentforce and AWS" src="assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
@@ -26,6 +23,11 @@ I build and run AI systems in production, on Salesforce and AWS. At AAA Auto Clu
 - **[blazo.dev](https://blazo.dev).** This site: Astro, MDX, Tailwind, Pagefind, Playwright and Vitest, on Cloudflare Workers.
 
 ### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.svg">
+  <img alt="Salesforce, AWS, Claude Code, Python, TypeScript, React, Node.js, Spring, Docker, GitHub" src="assets/icons-light.svg" width="100%">
+</picture>
 
 **Salesforce** &nbsp; Agentforce · Salesforce Knowledge · Lightning Experience · Gearset  
 **AI** &nbsp; Claude Code · MCP · FastMCP · RAG · Amazon Bedrock · Strands Agents  
