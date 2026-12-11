@@ -5,6 +5,6 @@
 <style>.in{animation:i .9s ease-out both}@keyframes i{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.in2{animation:i .9s .25s ease-out both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="1000" height="190" rx="14" fill="url(#g)"/><rect width="1000" height="190" rx="14" fill="url(#d)"/><rect width="1000" height="190" rx="14" fill="url(#r)"/>
 <text class="in" x="56" y="92" font-family="'Inter Tight','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#fff">Bryan Lazo</text>
-<text class="in2" x="58" y="130" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#A5F3FC">AI Engineer · Agentforce · AWS</text>
+<text class="in2" x="58" y="130" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#A5F3FC">AI Engineer · Enterprise AI Enablement</text>
 <text x="58" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#fff" opacity=".7">Dallas-Fort Worth, TX</text>
 </svg>
