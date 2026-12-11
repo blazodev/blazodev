@@ -12,12 +12,13 @@
 
 ---
 
-I build and run AI systems in production, on Salesforce and AWS. At AAA Auto Club Enterprises I am an AI Engineer on the Enterprise AI Enablement team. I work on Agentforce agents, a production AI chatbot used by call center agents in real time, and the developer tooling around Claude Code that our engineering teams use.
+I build AI agents in production, and the platform that helps engineering teams build with them. At AAA Auto Club Enterprises I am an AI Engineer on the Enterprise AI Enablement team: Agentforce agents, a production AI chatbot used by call center agents in real time, and the developer harness, standards and training around Claude Code.
 
 ### Work
 
 - **Agentforce on Salesforce Knowledge.** An agent built to replace a custom one hosted on AWS. The knowledge base moved once, from scratch, into Salesforce Knowledge, and existing behavior was matched before anything changed. In my tests it matched or beat the original's answers and responded faster.
 - **Production chatbot on AWS.** Bedrock agents, Knowledge Bases, Lambda, DynamoDB and CDK, with model-version migrations and security remediation.
+- **AI platform and governance.** Developer harness, MCP integrations, a spec-driven SDLC and security guardrails for AI work across engineering teams.
 - **AI developer tooling.** A custom harness around Claude Code, with subagents, that I maintain and teach to engineering teams.
 - **MCP integrations.** MCP servers connecting enterprise CRM platforms to Bedrock Knowledge Bases, architected and presented to engineering leadership.
 - **[blazo.dev](https://blazo.dev).** This site: Astro, MDX, Tailwind, Pagefind, Playwright and Vitest, on Cloudflare Workers.
