@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Bryan Lazo, Salesforce AI Engineer, Agentforce and AWS" src="assets/banner.svg" width="100%">
+  <img alt="Bryan Lazo, AI Engineer, Agentforce and AWS" src="assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ---
 
-I build and run AI systems in production, on Salesforce and AWS. At AAA Auto Club Enterprises I work on Agentforce agents, a production AI chatbot used by call center agents in real time, and the developer tooling around Claude Code that our engineering teams use.
+I build and run AI systems in production, on Salesforce and AWS. At AAA Auto Club Enterprises I am an AI Engineer on the Enterprise AI Enablement team. I work on Agentforce agents, a production AI chatbot used by call center agents in real time, and the developer tooling around Claude Code that our engineering teams use.
 
 ### Work
 
